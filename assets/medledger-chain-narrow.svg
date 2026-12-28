@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 832" role="img" aria-labelledby="t d"><title id="t">How MedLedger detects an edited entry</title><desc id="d">Four linked entries. Entry 7 was edited, so its stored hash no longer matches and the check reports a hash mismatch.</desc><style>@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="640" height="832" rx="10" fill="#101a4d"/><text x="40" y="58" font-size="33" font-weight="700" text-anchor="start" fill="#ffffff" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">One edited entry breaks the chain</text>
+<rect x="40" y="98" width="560" height="132" rx="8" fill="#182a7d" stroke="#5a6bd0" stroke-width="2"/>
+<text x="60" y="136" font-size="22" font-weight="400" text-anchor="start" fill="#b9c4f5" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Entry 5</text>
+<text x="60" y="172" font-size="27" font-weight="700" text-anchor="start" fill="#ffffff" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Record viewed</text>
+<text x="60" y="210" font-size="22" font-weight="400" text-anchor="start" fill="#b9c4f5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">hash b4a5500c</text>
+<path d="M320 230V264" stroke="#b9c4f5" stroke-width="4" />
+<rect x="40" y="264" width="560" height="132" rx="8" fill="#182a7d" stroke="#5a6bd0" stroke-width="2"/>
+<text x="60" y="302" font-size="22" font-weight="400" text-anchor="start" fill="#b9c4f5" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Entry 6</text>
+<text x="60" y="338" font-size="27" font-weight="700" text-anchor="start" fill="#ffffff" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Claim: $120</text>
+<text x="60" y="376" font-size="22" font-weight="400" text-anchor="start" fill="#b9c4f5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">hash 0db7d9fb</text>
+<path d="M320 396V430" stroke="#b9c4f5" stroke-width="4" />
+<rect x="40" y="430" width="560" height="132" rx="8" fill="#182a7d" stroke="#ff9a6b" stroke-width="4"/>
+<text x="60" y="468" font-size="22" font-weight="400" text-anchor="start" fill="#b9c4f5" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Entry 7</text>
+<text x="60" y="504" font-size="27" font-weight="700" text-anchor="start" fill="#ffffff" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Claim: $950</text>
+<text x="580" y="468" font-size="22" font-weight="700" text-anchor="end" fill="#ffb594" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Edited</text>
+<text x="60" y="542" font-size="22" font-weight="400" text-anchor="start" fill="#b9c4f5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">hash 96af0f88</text>
+<text x="580" y="542" font-size="22" font-weight="600" text-anchor="end" fill="#ffb594" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">now 149161cb</text>
+<path d="M320 562V596" stroke="#ff9a6b" stroke-width="4" stroke-dasharray='5 7'/>
+<rect x="40" y="596" width="560" height="132" rx="8" fill="#182a7d" stroke="#5a6bd0" stroke-width="2"/>
+<text x="60" y="634" font-size="22" font-weight="400" text-anchor="start" fill="#b9c4f5" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Entry 8</text>
+<text x="60" y="670" font-size="27" font-weight="700" text-anchor="start" fill="#ffffff" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Note added</text>
+<text x="60" y="708" font-size="22" font-weight="400" text-anchor="start" fill="#b9c4f5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">hash 097a5662</text>
+<text x="40" y="774" font-size="23" font-weight="400" text-anchor="start" fill="#b9c4f5" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">The stored hash no longer matches, so the</text>
+<text x="40" y="806" font-size="23" font-weight="400" text-anchor="start" fill="#b9c4f5" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">check reports entry 7. Example data.</text></svg>

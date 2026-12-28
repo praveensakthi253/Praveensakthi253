@@ -29,5 +29,5 @@ text{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}.m{font:600 22px ui
 <g transform="translate(0 442)"><g class="p7"><rect width="285" height="42" rx="4" fill="#ff7a45"/><text class="m" x="16" y="28.4" fill="#1b0d06" xml:space="preserve">next=//evil.example</text><rect class="s7" x="13" y="19.4" width="258" height="3" fill="#1b0d06"/></g></g>
 <rect x="716" y="221" width="8" height="520" fill="#fff"/>
 <text x="48" y="140" font-size="104" font-weight="700" letter-spacing="-2.6" fill="#fff">Praveen Sakthi</text>
-<text x="50" y="195" font-size="31" fill="#dfe5ff">I build security tools and AI agents, and the checks that keep them honest.</text>
+<text x="50" y="195" font-size="31" fill="#dfe5ff">Application security and AI agent security</text>
 </g></svg>

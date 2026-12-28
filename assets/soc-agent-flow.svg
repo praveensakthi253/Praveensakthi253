@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 506" role="img" aria-labelledby="t d"><title id="t">How soc-agent handles an alert</title><desc id="d">Alert, input scan in code, triage agent, response agent that can only propose, analyst approval, policy check in code, action log.</desc><style>@keyframes f{from{stroke-dashoffset:0}to{stroke-dashoffset:-98.5}}.f{animation:f 9s linear infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="1200" height="506" rx="10" fill="#101a4d"/><text x="40" y="58" font-size="34" font-weight="700" text-anchor="start" fill="#ffffff" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">soc-agent: the AI proposes, code and people decide</text>
+<rect x="40" y="80" width="20" height="20" rx="4" fill="#ffffff"/><text x="70" y="98" font-size="22" font-weight="400" text-anchor="start" fill="#b9c4f5" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Code</text>
+<rect x="160" y="80" width="20" height="20" rx="4" fill="#7d8ff5"/><text x="190" y="98" font-size="22" font-weight="400" text-anchor="start" fill="#b9c4f5" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">AI model</text>
+<rect x="310" y="80" width="20" height="20" rx="4" fill="#ff9a6b"/><text x="340" y="98" font-size="22" font-weight="400" text-anchor="start" fill="#b9c4f5" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Person</text>
+<path d="M165.0 192.0H1035.0V366.0H455.0" fill="none" stroke="#b9c4f5" stroke-width="3"/><path class="f" d="M165.0 192.0H1035.0V366.0H455.0" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" pathLength="100" stroke-dasharray="1.5 98.5"/>
+<rect x="40" y="140" width="250" height="104" rx="8" fill="#101a4d" stroke="#b9c4f5" stroke-width="2"/>
+<text x="60" y="185" font-size="26" font-weight="700" text-anchor="start" fill="#ffffff" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Alert</text>
+<text x="60" y="218" font-size="20" font-weight="400" text-anchor="start" fill="#ffffff" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Wazuh format</text>
+<rect x="330" y="140" width="250" height="104" rx="8" fill="#ffffff" stroke="#ffffff" stroke-width="2"/>
+<text x="350" y="185" font-size="26" font-weight="700" text-anchor="start" fill="#13206b" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Input scan</text>
+<text x="350" y="218" font-size="20" font-weight="400" text-anchor="start" fill="#13206b" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Stops prompt injection</text>
+<rect x="620" y="140" width="250" height="104" rx="8" fill="#7d8ff5" stroke="#7d8ff5" stroke-width="2"/>
+<text x="640" y="185" font-size="26" font-weight="700" text-anchor="start" fill="#0b1238" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Triage agent</text>
+<text x="640" y="218" font-size="20" font-weight="400" text-anchor="start" fill="#0b1238" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Reads and decides</text>
+<rect x="910" y="140" width="250" height="104" rx="8" fill="#7d8ff5" stroke="#7d8ff5" stroke-width="2"/>
+<text x="930" y="185" font-size="26" font-weight="700" text-anchor="start" fill="#0b1238" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Response agent</text>
+<text x="930" y="218" font-size="20" font-weight="400" text-anchor="start" fill="#0b1238" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Can only propose</text>
+<rect x="910" y="314" width="250" height="104" rx="8" fill="#ff9a6b" stroke="#ff9a6b" stroke-width="2"/>
+<text x="930" y="359" font-size="26" font-weight="700" text-anchor="start" fill="#2a0f04" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Analyst</text>
+<text x="930" y="392" font-size="20" font-weight="400" text-anchor="start" fill="#2a0f04" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Approves or denies</text>
+<rect x="620" y="314" width="250" height="104" rx="8" fill="#ffffff" stroke="#ffffff" stroke-width="2"/>
+<text x="640" y="359" font-size="26" font-weight="700" text-anchor="start" fill="#13206b" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Policy check</text>
+<text x="640" y="392" font-size="20" font-weight="400" text-anchor="start" fill="#13206b" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Blocks unsafe targets</text>
+<rect x="330" y="314" width="250" height="104" rx="8" fill="#101a4d" stroke="#b9c4f5" stroke-width="2"/>
+<text x="350" y="359" font-size="26" font-weight="700" text-anchor="start" fill="#ffffff" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Action log</text>
+<text x="350" y="392" font-size="20" font-weight="400" text-anchor="start" fill="#ffffff" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">Mock execution</text>
+<text x="40" y="476" font-size="21" font-weight="400" text-anchor="start" fill="#b9c4f5" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" xml:space="preserve">If the input scan finds an injection, the run stops before the model sees it and goes to a person.</text></svg>
