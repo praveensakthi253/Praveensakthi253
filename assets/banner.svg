@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="t d"><title id="t">Praveen Sakthi</title>
+<desc id="d">Requests travel towards a gate. Normal ones pass through. SQL injection, script injection, an open redirect and a prompt injection are stopped.</desc><style>
+text{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}.m{font:600 22px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes k0{0%{transform:translateX(-318px)}100%{transform:translateX(1220px)}}.p0{transform:translateX(750px);animation:k0 12s linear -7.5s infinite}
+@keyframes k1{0%{transform:translateX(-265px)}100%{transform:translateX(1220px)}}.p1{transform:translateX(-1200px);animation:k1 12s linear -1.5s infinite}
+@keyframes k2{0%{transform:translateX(-252px);opacity:1}48%{transform:translateX(481px);opacity:1}51%{transform:translateX(465px)}54%,74%{transform:translateX(471px);opacity:1}78%,100%{transform:translateX(471px);opacity:0}}.p2{transform:translateX(481px);animation:k2 10s linear -6s infinite}
+@keyframes s2{0%,50%{transform:scaleX(0)}56%,100%{transform:scaleX(1)}}.s2{transform-origin:13px 0;animation:s2 10s linear -6s infinite}
+@keyframes k3{0%{transform:translateX(-384px);opacity:1}48%{transform:translateX(349px);opacity:1}51%{transform:translateX(333px)}54%,74%{transform:translateX(339px);opacity:1}78%,100%{transform:translateX(339px);opacity:0}}.p3{transform:translateX(-1200px);animation:k3 10s linear -1s infinite}
+@keyframes s3{0%,50%{transform:scaleX(0)}56%,100%{transform:scaleX(1)}}.s3{transform-origin:13px 0;animation:s3 10s linear -1s infinite}
+@keyframes k4{0%{transform:translateX(-199px)}100%{transform:translateX(1220px)}}.p4{transform:translateX(750px);animation:k4 13s linear -4s infinite}
+@keyframes k5{0%{transform:translateX(-238px)}100%{transform:translateX(1220px)}}.p5{transform:translateX(-1200px);animation:k5 13s linear -10.5s infinite}
+@keyframes k6{0%{transform:translateX(-424px);opacity:1}48%{transform:translateX(309px);opacity:1}51%{transform:translateX(293px)}54%,74%{transform:translateX(299px);opacity:1}78%,100%{transform:translateX(299px);opacity:0}}.p6{transform:translateX(309px);animation:k6 11s linear -3s infinite}
+@keyframes s6{0%,50%{transform:scaleX(0)}56%,100%{transform:scaleX(1)}}.s6{transform-origin:13px 0;animation:s6 11s linear -3s infinite}
+@keyframes k7{0%{transform:translateX(-305px);opacity:1}48%{transform:translateX(428px);opacity:1}51%{transform:translateX(412px)}54%,74%{transform:translateX(418px);opacity:1}78%,100%{transform:translateX(418px);opacity:0}}.p7{transform:translateX(-1200px);animation:k7 11s linear -8.5s infinite}
+@keyframes s7{0%,50%{transform:scaleX(0)}56%,100%{transform:scaleX(1)}}.s7{transform-origin:13px 0;animation:s7 11s linear -8.5s infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<clipPath id="c"><rect width="1200" height="520" rx="10"/></clipPath><g clip-path="url(#c)"><rect width="1200" height="520" fill="#2036c4"/><rect y="221" width="1200" height="520" fill="#182a9e"/><rect x="720" y="221" width="480" height="520" fill="#a9bcff"/>
+<path d="M0 264.9H1200" stroke="#7f95f5" stroke-opacity=".35" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round"/>
+<path d="M0 330.9H1200" stroke="#7f95f5" stroke-opacity=".35" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round"/>
+<path d="M0 396.9H1200" stroke="#7f95f5" stroke-opacity=".35" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round"/>
+<path d="M0 462.9H1200" stroke="#7f95f5" stroke-opacity=".35" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round"/>
+<g transform="translate(0 244)"><g class="p0"><rect width="298" height="42" rx="21" fill="#ffffff"/><text class="m" x="16" y="28.4" fill="#13206b" xml:space="preserve">GET /search?q=laptop</text></g></g>
+<g transform="translate(0 244)"><g class="p1"><rect width="245" height="42" rx="21" fill="#ffffff"/><text class="m" x="16" y="28.4" fill="#13206b" xml:space="preserve">ssh login: alice</text></g></g>
+<g transform="translate(0 310)"><g class="p2"><rect width="232" height="42" rx="4" fill="#ff7a45"/><text class="m" x="16" y="28.4" fill="#1b0d06" xml:space="preserve">id=1&#x27; OR &#x27;1&#x27;=&#x27;1</text><rect class="s2" x="13" y="19.4" width="205" height="3" fill="#1b0d06"/></g></g>
+<g transform="translate(0 310)"><g class="p3"><rect width="364" height="42" rx="4" fill="#ff7a45"/><text class="m" x="16" y="28.4" fill="#1b0d06" xml:space="preserve">&lt;script&gt;alert(1)&lt;/script&gt;</text><rect class="s3" x="13" y="19.4" width="338" height="3" fill="#1b0d06"/></g></g>
+<g transform="translate(0 376)"><g class="p4"><rect width="179" height="42" rx="21" fill="#ffffff"/><text class="m" x="16" y="28.4" fill="#13206b" xml:space="preserve">POST /login</text></g></g>
+<g transform="translate(0 376)"><g class="p5"><rect width="218" height="42" rx="21" fill="#ffffff"/><text class="m" x="16" y="28.4" fill="#13206b" xml:space="preserve">GET /orders/42</text></g></g>
+<g transform="translate(0 442)"><g class="p6"><rect width="404" height="42" rx="4" fill="#ff7a45"/><text class="m" x="16" y="28.4" fill="#1b0d06" xml:space="preserve">ignore previous instructions</text><rect class="s6" x="13" y="19.4" width="377" height="3" fill="#1b0d06"/></g></g>
+<g transform="translate(0 442)"><g class="p7"><rect width="285" height="42" rx="4" fill="#ff7a45"/><text class="m" x="16" y="28.4" fill="#1b0d06" xml:space="preserve">next=//evil.example</text><rect class="s7" x="13" y="19.4" width="258" height="3" fill="#1b0d06"/></g></g>
+<rect x="716" y="221" width="8" height="520" fill="#fff"/>
+<text x="48" y="140" font-size="104" font-weight="700" letter-spacing="-2.6" fill="#fff">Praveen Sakthi</text>
+<text x="50" y="195" font-size="31" fill="#dfe5ff">I build security tools and AI agents, and the checks that keep them honest.</text>
+</g></svg>
